@@ -26,3 +26,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `EditProductForm`
 + `/followinglist/` - Basically my shopping cart but cannot buy all at once.
   + `followingListComponent`
++ `/portfolios` - current user's portfolio
++ `/portfolios/:id` - A specific user's portfolio   
+
