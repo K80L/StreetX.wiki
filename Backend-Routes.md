@@ -8,10 +8,7 @@
 
 ### `users`
 + `POST /api/users` - sign up
-
-### `portfolio`
-+ `GET /api/portfolio` - current user's portfolio. Shows items on sale, gains/loss, total market value
-+ `GET /api/portfolios/:id` - get a user's portfolio
++ `GET /api/users/:id` - get a user's portfolio. Shows items on sale, gains/loss, total market value
 
 ### `session`
 + `POST /api/session` - log in
