@@ -1,1 +1,1 @@
-Welcome to the StokedExchange wiki!
+Welcome to the StreetXchange wiki!
