@@ -21,10 +21,10 @@
 + `PATCH /api/products/:product_id` - edit a product on sale
 + `DELETE /api/products/:product_id` - remove a product on sale
 
-### `followinglist`
-+ `GET /api/followinglist` - return current user's followinglist items
-+ `POST /api/followinglist` - add item to followinglist
-+ `DELETE /api/followinglist` - remove item from followinglist
+### `following_list`
++ `GET /api/following_list` - return current user's following_list items
++ `POST /api/following_list` - add item to following_list
++ `DELETE /api/following_list` - remove item from following_list
 
 ### `search`
 + `GET /api/search` - return items from a search
