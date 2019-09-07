@@ -19,32 +19,27 @@
       95: { 
         id: 95
         user_id: 13
-        product_listing_id: 9
+        product_listing_id: 987
       },
       131: {
         id: 131
         user_id: 13
         product_listing_id: 149
       },
-        273: {
-          id: 273
-          user_id: 688  
-          product_listing_id:652
+      273: {
+        id: 273
+        user_id: 688  
+        product_listing_id: 639
         },
-      572: {
-        id: 572
-        user_id: 13
-        product_listing_id:749
-      },
       952: {
         id: 952
         user_id: 688  
-        product_listing_id:149
+        product_listing_id: 149
       },
       616: {
         id: 616
         user_id: 33
-        product_listing_id:810
+        product_listing_id: 987
       }
     },
     product: {
@@ -76,8 +71,8 @@
         retail_price: 178.00
         current_price: 202.00
       },
-      572: {
-        id: 572
+      639: {
+        id: 639
         product_id:444
         seller_id: 13
         size: "9"
