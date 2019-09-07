@@ -8,7 +8,7 @@
 
 ### `users`
 + `POST /api/users` - sign up
-+ `GET /api/users/:id` - get a user's portfolio. Shows items on sale, gains/loss, total market value
++ `GET /api/users/:user_id` - get a user's portfolio. Shows items on sale, gains/loss, total market value
 
 ### `session`
 + `POST /api/session` - log in
@@ -16,10 +16,10 @@
 
 ### `products`
 + `GET /api/products` - get all products
-+ `GET /api/product/:id` - get a single product i.e. jordan 1 Retro High Obsidian
++ `GET /api/product/:product_id` - get a single product i.e. jordan 1 Retro High Obsidian
 + `POST /api/products` - create a new product for sale
-+ `PATCH /api/products/:id` - edit a product on sale
-+ `DELETE /api/products/:id` - remove a product on sale
++ `PATCH /api/products/:product_id` - edit a product on sale
++ `DELETE /api/products/:product_id` - remove a product on sale
 
 ### `followinglist`
 + `GET /api/followinglist` - return current user's followinglist items
