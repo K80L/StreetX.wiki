@@ -14,10 +14,10 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + user has_many `following_list` via following_list_id (somewhat much like a shopping cart)
-+ user has_many `products listings` via seller_id class_name `Product Listings`
++ user has_many `products listings` via seller_id class_name `product_listings`
 
 
-## 'Following List' (this will be my joins table linking `User` <--> `Product Listings`
+## `following_list` (this will be my joins table linking `User` <--> `product_listings`
 | column name         | data type | details                   |
 |:--------------------|:---------:|:--------------------------|
 | `id`                | integer   | not null, primary key     |
@@ -26,27 +26,26 @@
 | `created_at`        | datetime  | not null                  |
 | `updated_at`        | datetime  | not null                  |
 
-+ `following list` belongs_to `user` via following_list_id
-+ `following list` belongs_to `product listing` via product_listing_id
++ `following list` belongs_to `user` via `user_id`
++ `following list` belongs_to `product_listing` via `product_listing_id`
 + index on `user_id`
 + index on `product_listing_id`
 
 
-## 'Product' 
+## `product`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null,                 |
 | `description`     | string    | not null,                 |
-| `image_url`       | string    | not null,                 |
 | `brand`           | string    | not null,                 |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ `product` has_many `product listings` through `product_id`
++ `product` has_many `product_listings` via `product_id`
 
 
-## 'Product Listings' 
+## `product_listings` 
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -59,8 +58,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ `product listings` belongs_to `product` via product_id class_name `Product`
-+ `product listings` belongs_to `seller` via seller_id class_name `User`
-+ `product listings` has_many `following list` via product_listing_id class_name `Following_List`
++ `product_listings` belongs_to `product` via product_id class_name `product`
++ `product_listings` belongs_to `seller` via seller_id class_name `user`
++ `product_listings` has_many `following_list` via product_listing_id class_name `following_list`
 + index on `seller_id`
 + index on `product_id`
