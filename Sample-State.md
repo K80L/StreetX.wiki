@@ -81,8 +81,8 @@
         product_id:444
         seller_id: 13
         size: "9"
-        retail_price: 160
-        current_price: 375
+        retail_price: 160.00
+        current_price: 375.00
       },
       987: { 
         id: 987
