@@ -24,7 +24,7 @@
 ### `following_list`
 + `GET /api/following_list` - return current user's following_list items
 + `POST /api/following_list` - add item to following_list
-+ `DELETE /api/following_list` - remove item from following_list
++ `DELETE /api/following_list/:id` - remove item from following_list
 
 ### `search`
 + `GET /api/search` - return items from a search
