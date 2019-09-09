@@ -18,12 +18,15 @@ StreetXchange, a StockX clone, is an ecommerce website that operates similarly t
 
 ### 4. Followinglist (09/16/2019, 2 days)
   + User have a list of products they are following
+  + Followinglist shows the specific item being followed including current price and 
 
 ### 5. Portfolio (09/18/2019, 1 day)
   + Users have a personal portfolio showing their items for sale, gains/losses, and net value
-  + Users can view other user's portfolios
+  + Users can view other user's portfolios which also shows that information.
 
-### 6. Search Users (09/19/2019, 2 day)
+### 6. Search (09/19/2019, 2 days)
   + Users can search for a product
+  + Users can search for another user
+  + Searchbar will narrow down products as the search entry gets more specific
 
 ### 7. Production README (09/20/2019, 0.5 days)
