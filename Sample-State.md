@@ -4,7 +4,7 @@
     users: {
       13: {
         id: 13,
-        username: "fluffy"
+        username: "kevin"
       },
         33: {
           id: 33,
@@ -15,7 +15,7 @@
         username: "mary"
       }
     },
-    following_list: {
+    followingList: {
       95: { 
         id: 95
         user_id: 13
@@ -62,7 +62,7 @@
         brand: "A Bathing Ape"
       }
     },
-    product_listing: {
+    productListing: {
       149: {
         id: 149
         product_id:222
@@ -96,6 +96,6 @@
     login: ["Incorrect username/password combination"],
     signupForm: ["Invalid username and/or password"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 13 }
 }
 ```
