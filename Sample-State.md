@@ -18,28 +18,28 @@
     followingList: {
       95: { 
         id: 95
-        user_id: 13
-        product_listing_id: 987
+        userId: 13
+        productListingId: 987
       },
       131: {
         id: 131
-        user_id: 13
-        product_listing_id: 149
+        userId: 13
+        productListingId: 149
       },
       273: {
         id: 273
-        user_id: 688  
-        product_listing_id: 639
+        userId: 688  
+        productListingId: 639
         },
       952: {
         id: 952
-        user_id: 688  
-        product_listing_id: 149
+        userId: 688  
+        productListingId: 149
       },
       616: {
         id: 616
-        user_id: 33
-        product_listing_id: 987
+        userId: 33
+        productListingId: 987
       }
     },
     product: {
@@ -65,27 +65,27 @@
     productListing: {
       149: {
         id: 149
-        product_id:222
-        seller_id: 33
+        productId:222
+        sellerId: 33
         size: "N/A"
-        retail_price: 178.00
-        current_price: 202.00
+        retailPrice: 178.00
+        currentPrice: 202.00
       },
       639: {
         id: 639
-        product_id:444
-        seller_id: 13
+        productId:444
+        sellerId: 13
         size: "9"
-        retail_price: 160.00
-        current_price: 375.00
+        retailPrice: 160.00
+        currentPrice: 375.00
       },
       987: { 
         id: 987
-        product_id: 555
-        seller_id: 688
+        productId: 555
+        sellerId: 688
         size: "L"
-        retail_price: 99.00
-        current_price: 105.00
+        retailPrice: 99.00
+        currentPrice: 105.00
       }
     }
   },
