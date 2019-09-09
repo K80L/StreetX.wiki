@@ -32,7 +32,7 @@
 + index on `product_listing_id`
 
 
-## `product`
+## `products`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
