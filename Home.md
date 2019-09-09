@@ -1,5 +1,5 @@
 
-# Welcome to the StreetXchange wiki!
+# StreetX Design Documents
 * [Backend Routes](https://github.com/93lykevin/StreetX/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/93lykevin/StreetX/wiki/Frontend-Routes)
 * [MVP List](https://github.com/93lykevin/StreetX/wiki/MVP-List)
