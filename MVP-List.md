@@ -7,7 +7,7 @@ StreetX, a StockX clone, is an ecommerce website that operates similarly to how 
 ### 2. New account creation, login, and guest/demo login (09/09/2019, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use certain features without logging in (creating chirps & likes)
+  + Users can't use certain features without logging in (buying, selling)
 
 ### 3. Product Listings (CRUD) (09/11/2019, 3 days)
   + Logged in users can create a new listing - CREATE
