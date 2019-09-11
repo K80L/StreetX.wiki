@@ -32,13 +32,15 @@
 + index on `product_listing_id`
 
 
-## `products`
+## `product`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null,                 |
 | `description`     | string    | not null,                 |
 | `brand`           | string    | not null,                 |
+| `release_date`    | string    | not null,                 |
+| `retail_price`    | float     | not null,                 |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -52,9 +54,8 @@
 | `product_id`      | integer   | not null, foreign key     | 
 | `seller_id`       | integer   | not null, foreign key     | 
 | `size`            | string    | not null,                 |
-| `retail_price`    | float     | not null,                 |
-| `current_price`   | float     | not null,                 |
 | `condition`       | string    | not null,                 |
+| `current_price`   | float     | not null,                 |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
