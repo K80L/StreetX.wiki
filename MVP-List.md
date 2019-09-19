@@ -31,7 +31,6 @@ StreetX, a StockX clone, is an ecommerce website that operates similarly to how 
 
 ### 6. Search (09/16/2019, 2 days)
   + Users can search for a product
-  + Users can search for another user
   + Searchbar will narrow down products as the search entry gets more specific
 
 ### 7. Production README (09/20/2019, 0.5 days)
